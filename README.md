@@ -3,5 +3,5 @@ Implemented an anomaly detection model on smart meter data using Isolation Fores
 • Achieved high accuracy in distinguishing normal vs. abnormal usage, reducing false alarms significantly.
 • Visualized anomalies on consumption-time plots for clear interpretability and practical insights.
 
-**Random Forest Model in main.py file**
+**Random Forest Model in main.py file**.
 **Isolation Forest Model in script.py file**
